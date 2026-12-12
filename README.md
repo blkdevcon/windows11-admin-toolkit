@@ -1,6 +1,6 @@
 # Windows 11 Admin Toolkit
 
-A batch-file menu for Windows 11 administrators. Launches with an auto-UAC prompt and organizes common admin commands into categorized sub-menus. No installation required — run as administrator and navigate with number keys.
+A batch-file menu for Windows 11 administrators with **94 commands across 9 categories**. Launches with an auto-UAC prompt and organizes common admin commands into categorized sub-menus. No installation required — run as administrator and navigate with number keys.
 
 ---
 
